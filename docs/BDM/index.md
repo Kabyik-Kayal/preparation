@@ -1,15 +1,15 @@
 ---
-title: BDM Quiz 1
-description: Business Data Management Quiz 1 master preparation module as a PDF.
+title: BDM
+description: Business Data Management master preparation module as a PDF.
 tags:
   - bdm
   - business-data-management
   - quiz
   - pdf
 ---
-# BDM Quiz 1
+# BDM
 
-> Business Data Management Quiz 1 preparation covering economics, organizational buying, data management, Excel, and financial liquidity.
+> Business Data Management preparation covering economics, organizational buying, data management, Excel, and financial liquidity.
 
 ## Download
 
