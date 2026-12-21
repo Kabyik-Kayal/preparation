@@ -1,5 +1,5 @@
 site_name: Prep Hub
-site_url: https://preparation.kabyik.dev/
+site_url: https://preparation.kabyik.in/
 site_author: Kabyik Kayal
 site_description: >-
   A searchable knowledge and exam-preparation hub — viva questions, revision
@@ -10,7 +10,7 @@ repo_url: https://github.com/Kabyik-Kayal/preparation
 edit_uri: edit/main/docs/
 
 copyright: >-
-  © Kabyik Kayal — <a href="https://kabyik.dev">kabyik.dev</a>
+  © Kabyik Kayal — <a href="https://www.kabyik.in">kabyik.in</a>
 
 theme:
   name: material
@@ -123,7 +123,7 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/Kabyik-Kayal
     - icon: fontawesome/solid/globe
-      link: https://kabyik.dev
+      link: https://www.kabyik.in
 
 nav:
   - Home: index.md
