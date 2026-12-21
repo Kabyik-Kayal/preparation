@@ -7,7 +7,7 @@
 A searchable knowledge and exam-preparation hub — viva questions, revision
 notes, interview prep, and technical cheat sheets.
 
-**Live site: [preparation.kabyik.dev](https://preparation.kabyik.dev)**
+**Live site: [preparation.kabyik.in](https://preparation.kabyik.in)**
 
 Drop a Markdown file into `docs/`, push to `main`, and it publishes as a
 clean, searchable page — no per-page frontend work.
@@ -165,4 +165,4 @@ preparation/
 
 ## Author
 
-© Kabyik Kayal — [kabyik.dev](https://kabyik.dev) · [GitHub](https://github.com/Kabyik-Kayal)
+© Kabyik Kayal — [kabyik.in](https://www.kabyik.in) · [GitHub](https://github.com/Kabyik-Kayal)

@@ -1,6 +1,6 @@
 /* ==========================================================================
   Prep Hub — neo-brutalist theme
-   Matched to kabyik.dev: cream paper, black ink, condensed display type,
+   Matched to kabyik.in: cream paper, black ink, condensed display type,
    hard-edged offset shadows, zero border radius.
 
    Tuned for long reading sessions. The brutalist chrome (hard borders, offset
@@ -748,7 +748,7 @@ mjx-container {
   color: var(--bk-ink);
 }
 
-/* --- Decorative dotted squares (desktop only, like kabyik.dev) ----------
+/* --- Decorative dotted squares (desktop only, like kabyik.in) ----------
    These were position:fixed, which parked them in peripheral vision for the
    entire scroll of an 800-line page. Now absolute: they mark the top of the
    article and scroll away once you're actually reading. */
